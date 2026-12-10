@@ -1,5 +1,5 @@
 # Instagram API Client
-instagrapi==2.6.9
+instagrapi==3.1.0
 
 # Utilities
 colorama==0.4.6
